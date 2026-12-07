@@ -1,0 +1,14 @@
+---
+title: "C++20 Quarto smoke test"
+format: html
+jupyter: xcpp20
+---
+
+```{cpp}
+#include <cstdio>
+int quarto_sample = 21;
+```
+
+```{cpp}
+std::printf("QUARTO_CPP_OK=%d\n", quarto_sample * 2);
+```

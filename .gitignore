@@ -1,0 +1,10 @@
+*.swp
+*.swo
+*.log
+__pycache__/
+*.pyc
+.Rhistory
+.quarto/
+*_files/
+*.quarto_ipynb
+/examples/demo.html
