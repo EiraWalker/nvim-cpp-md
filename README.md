@@ -1,6 +1,10 @@
 # nvim-cpp-md
 
-在 Windows Neovim 中执行 `*.cpp.md` 和 Quarto `.qmd` 里的 C++20 代码。Molten 负责执行和显示输出，xeus-cpp 提供 Jupyter 内核，Quarto 与 Otter 识别文档中的代码块。
+本仓库收录 Windows Neovim 的日常通用配置、`D:/code/learning` 的项目配置，以及一套单独可用的 C++ Notebook 配置。
+
+- 看日常配置：[`profile/`](profile/) 和[配置地图](docs/profile.md)。
+- 看学习项目：[`projects/learning/`](projects/learning/)。其他项目的定制未收录。
+- 只想运行 C++ Notebook：用 [`nvim/`](nvim/) 下的最小配置，见下方步骤。Molten 执行并显示输出，xeus-cpp 提供 Jupyter 内核，Quarto 与 Otter 识别文档代码块。
 
 ## 怎么用
 
