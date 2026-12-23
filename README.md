@@ -52,4 +52,4 @@ nvim -u $init "$repo/examples/demo.cpp.md"
 
 **已知限制：** Windows 原生 xeus-cpp 已验证基础 C++ 执行，但本机测试 `std::vector` 时遇到 MSVC JIT 缺失符号。见 [xeus-cpp #144](https://github.com/compiler-research/xeus-cpp/issues/144)。
 
-本仓库的配置、脚本和示例采用 [MIT](LICENSE)；上游依赖仍按各自许可证发布。
+本仓库的配置、脚本和示例采用 [MITNC-1.0](LICENSE)；上游依赖仍按各自许可证发布。
